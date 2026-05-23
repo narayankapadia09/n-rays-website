@@ -1,0 +1,20 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
+
+# Local-only
+node_modules/
+
+# Junk artifacts (e.g. accidentally-saved webpages)
+*.jpge.html
+*.jpge_files/

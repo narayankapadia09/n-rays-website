@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="N-rays — 3D Architectural Visualization. Where your imaginations come true. Photoreal exteriors, interiors, product renders and animation." />
+  <title>N-rays — 3D Architectural Visualization Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Cursor follower -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="logo">
+        <img src="assets/Logo.jpg" alt="N-rays · 3D Architectural Visualization" class="logo__img" />
+      </a>
+      <nav class="nav__links">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#studio">Studio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn--small">Start a project</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <canvas id="heroCanvas" class="hero__canvas"></canvas>
+    <div class="hero__grid"></div>
+    <div class="hero__content">
+      <div class="hero__eyebrow">
+        <span class="dot"></span> 3D Architectural Visualization Studio
+      </div>
+      <h1 class="hero__title">
+        Where your<br />
+        <span class="gradient-text">imaginations</span> come true.
+      </h1>
+      <p class="hero__sub">
+        N-rays is an architectural visualization studio crafting photoreal renders
+        of exteriors, interiors, products and cinematic 3D animation — built for
+        architects, developers and brands who care about the detail.
+      </p>
+      <div class="hero__cta">
+        <a href="#work" class="btn btn--primary">See our work →</a>
+        <a href="https://wa.me/919033135778" target="_blank" rel="noopener" class="btn btn--ghost">Chat on WhatsApp</a>
+      </div>
+      <div class="hero__values">
+        <div><strong>Photoreal</strong><span>Every frame, every angle</span></div>
+        <div><strong>Fast turnaround</strong><span>Built around your deadline</span></div>
+        <div><strong>Unlimited revisions</strong><span>Until you love it</span></div>
+      </div>
+    </div>
+    <div class="hero__scroll">scroll ↓</div>
+  </section>
+
+  <!-- Marquee -->
+  <section class="marquee">
+    <div class="marquee__track">
+      <span>EXTERIORS</span><span>◆</span>
+      <span>INTERIORS</span><span>◆</span>
+      <span>PRODUCT VIZ</span><span>◆</span>
+      <span>ANIMATION</span><span>◆</span>
+      <span>3DS MAX</span><span>◆</span>
+      <span>CORONA</span><span>◆</span>
+      <span>V-RAY</span><span>◆</span>
+      <span>WALKTHROUGHS</span><span>◆</span>
+      <span>EXTERIORS</span><span>◆</span>
+      <span>INTERIORS</span><span>◆</span>
+      <span>PRODUCT VIZ</span><span>◆</span>
+      <span>ANIMATION</span><span>◆</span>
+      <span>3DS MAX</span><span>◆</span>
+      <span>CORONA</span><span>◆</span>
+      <span>V-RAY</span><span>◆</span>
+      <span>WALKTHROUGHS</span><span>◆</span>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="section__head">
+      <span class="section__num">01 / Services</span>
+      <h2 class="section__title">From <em>concept sketch</em> to <em>final frame</em>.</h2>
+    </div>
+
+    <div class="services">
+      <article class="service">
+        <div class="service__num">01</div>
+        <h3>Architectural Exteriors</h3>
+        <p>Buildings, facades, residential and commercial — daylight, twilight and night moods built to sell the design.</p>
+        <ul>
+          <li>Residential & commercial</li>
+          <li>Marketing imagery</li>
+          <li>Aerial & street views</li>
+        </ul>
+      </article>
+
+      <article class="service">
+        <div class="service__num">02</div>
+        <h3>Interior Design Renders</h3>
+        <p>Living, kitchen, bedroom, hospitality and retail interiors — lit and styled so clients can step inside the space.</p>
+        <ul>
+          <li>Residential interiors</li>
+          <li>Hospitality & retail</li>
+          <li>Office & workspaces</li>
+        </ul>
+      </article>
+
+      <article class="service">
+        <div class="service__num">03</div>
+        <h3>Product & Furniture Viz</h3>
+        <p>Hero shots and lifestyle scenes built from your CAD or sketch — ready for ecommerce, catalog and campaigns.</p>
+        <ul>
+          <li>Furniture & lighting</li>
+          <li>Product hero shots</li>
+          <li>Catalog imagery</li>
+        </ul>
+      </article>
+
+      <article class="service">
+        <div class="service__num">04</div>
+        <h3>Animation & Walkthroughs</h3>
+        <p>Cinematic fly-throughs, interior walkthroughs and reels that bring your project to life — story-first, frame-perfect.</p>
+        <ul>
+          <li>Architectural fly-throughs</li>
+          <li>Interior walkthroughs</li>
+          <li>Social reels</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="section section--dark" id="work">
+    <div class="section__head">
+      <span class="section__num">02 / Selected work</span>
+      <h2 class="section__title">A few frames from <em>the studio</em>.</h2>
+    </div>
+
+    <div class="filter">
+      <button class="filter__btn is-active" data-filter="all">All</button>
+      <button class="filter__btn" data-filter="bedroom">Bedrooms</button>
+      <button class="filter__btn" data-filter="living">Living Rooms</button>
+      <button class="filter__btn" data-filter="bath">Bathrooms</button>
+      <button class="filter__btn" data-filter="storage">Storage</button>
+    </div>
+
+    <div class="portfolio">
+      <a href="assets/Bedroom%201.jpg" target="_blank" rel="noopener" class="card" data-cat="bedroom">
+        <div class="card__visual"><img src="assets/Bedroom%201.jpg" alt="Master bedroom render" loading="lazy" /></div>
+        <div class="card__meta">
+          <span class="card__tag">Bedroom</span>
+          <h3>Master Bedroom</h3>
+          <p>Warm minimal · Wood & beige palette</p>
+        </div>
+      </a>
+
+      <a href="assets/Living%20room%201.jpg" target="_blank" rel="noopener" class="card" data-cat="living">
+        <div class="card__visual"><img src="assets/Living%20room%201.jpg" alt="Living room render" loading="lazy" /></div>
+        <div class="card__meta">
+          <span class="card__tag">Living Room</span>
+          <h3>Living Area · 01</h3>
+          <p>Contemporary residential</p>
+        </div>
+      </a>
+
+      <a href="assets/Bedroom%202.jpg" target="_blank" rel="noopener" class="card" data-cat="bedroom">
+        <div class="card__visual"><img src="assets/Bedroom%202.jpg" alt="Bedroom render" loading="lazy" /></div>
+        <div class="card__meta">
+          <span class="card__tag">Bedroom</span>
+          <h3>Bedroom · 02</h3>
+          <p>Soft daylight interior</p>
+        </div>
+      </a>
+
+      <a href="assets/Shower%201.jpg" target="_blank" rel="noopener" class="card" data-cat="bath">
+        <div class="card__visual"><img src="assets/Shower%201.jpg" alt="Bathroom shower render" loading="lazy" /></div>
+        <div class="card__meta">
+          <span class="card__tag">Bathroom</span>
+          <h3>Shower &amp; Bath · 01</h3>
+          <p>Stone & glass · Spa-style</p>
+        </div>
+      </a>
+
+      <a href="assets/Bedroom%203.jpg" target="_blank" rel="noopener" class="card" data-cat="bedroom">
+        <div class="card__visual"><img src="assets/Bedroom%203.jpg" alt="Bedroom render" loading="lazy" /></div>
+        <div class="card__meta">
+          <span class="card__tag">Bedroom</span>
+          <h3>Bedroom · 03</h3>
+          <p>Modern residential interior</p>
+        </div>
+      </a>
+
+      <a href="assets/Living%20Room%202.jpg" target="_blank" rel="noopener" class="card" data-cat="living">
+        <div class="card__visual"><img src="assets/Living%20Room%202.jpg" alt="Living room render" loading="lazy" /></div>
+        <div class="card__meta">
+          <span class="card__tag">Living Room</span>
+          <h3>Living Area · 02</h3>
+          <p>Open-plan living</p>
+        </div>
+      </a>
+
+      <a href="assets/wardrobe.jpg" target="_blank" rel="noopener" class="card" data-cat="storage">
+        <div class="card__visual"><img src="assets/wardrobe.jpg" alt="Wardrobe design render" loading="lazy" /></div>
+        <div class="card__meta">
+          <span class="card__tag">Storage</span>
+          <h3>Wardrobe Design</h3>
+          <p>Custom storage & joinery</p>
+        </div>
+      </a>
+
+      <a href="assets/Bedroom%204.jpg" target="_blank" rel="noopener" class="card" data-cat="bedroom">
+        <div class="card__visual"><img src="assets/Bedroom%204.jpg" alt="Bedroom render" loading="lazy" /></div>
+        <div class="card__meta">
+          <span class="card__tag">Bedroom</span>
+          <h3>Bedroom · 04</h3>
+          <p>Warm, light-filled scheme</p>
+        </div>
+      </a>
+
+      <a href="assets/Shower%202.jpg" target="_blank" rel="noopener" class="card" data-cat="bath">
+        <div class="card__visual"><img src="assets/Shower%202.jpg" alt="Bathroom shower render" loading="lazy" /></div>
+        <div class="card__meta">
+          <span class="card__tag">Bathroom</span>
+          <h3>Shower &amp; Bath · 02</h3>
+          <p>Detailed material study</p>
+        </div>
+      </a>
+
+      <a href="assets/Living%20Room%203.jpg" target="_blank" rel="noopener" class="card" data-cat="living">
+        <div class="card__visual"><img src="assets/Living%20Room%203.jpg" alt="Living room render" loading="lazy" /></div>
+        <div class="card__meta">
+          <span class="card__tag">Living Room</span>
+          <h3>Living Area · 03</h3>
+          <p>Residential living scene</p>
+        </div>
+      </a>
+
+      <a href="assets/Bedroom%205.jpg" target="_blank" rel="noopener" class="card" data-cat="bedroom">
+        <div class="card__visual"><img src="assets/Bedroom%205.jpg" alt="Bedroom render" loading="lazy" /></div>
+        <div class="card__meta">
+          <span class="card__tag">Bedroom</span>
+          <h3>Bedroom · 05</h3>
+          <p>Cosy residential bedroom</p>
+        </div>
+      </a>
+
+      <a href="assets/513979488_1106325261554004_127869801785088657_n.jpg" target="_blank" rel="noopener" class="card" data-cat="bedroom">
+        <div class="card__visual"><img src="assets/513979488_1106325261554004_127869801785088657_n.jpg" alt="Bedroom TV wall render" loading="lazy" /></div>
+        <div class="card__meta">
+          <span class="card__tag">Bedroom</span>
+          <h3>Bedroom · TV Wall</h3>
+          <p>Media wall & seating detail</p>
+        </div>
+      </a>
+    </div>
+
+    <p class="portfolio__note">
+      More on Instagram —
+      <a href="https://www.instagram.com/n.rays_3d/" target="_blank" rel="noopener">@n.rays_3d</a>
+    </p>
+  </section>
+
+  <!-- Process -->
+  <section class="section" id="process">
+    <div class="section__head">
+      <span class="section__num">03 / Process</span>
+      <h2 class="section__title">A workflow built around <em>your deadline</em>.</h2>
+    </div>
+
+    <div class="process">
+      <div class="step">
+        <div class="step__num">01</div>
+        <h3>Brief & references</h3>
+        <p>Share your drawings, references and the mood you're after. We confirm scope, shot list and turnaround.</p>
+      </div>
+      <div class="step">
+        <div class="step__num">02</div>
+        <h3>Modeling & blockout</h3>
+        <p>From your DWG, SKP, Revit or CAD files we build the scene, lock cameras and validate proportions.</p>
+      </div>
+      <div class="step">
+        <div class="step__num">03</div>
+        <h3>Lighting & materials</h3>
+        <p>Physically-based shading, real-world lighting and post — pushed until each frame holds at full resolution.</p>
+      </div>
+      <div class="step">
+        <div class="step__num">04</div>
+        <h3>Review & delivery</h3>
+        <p>Revisions until you're happy. Final delivery in every format you need — print, web, reels and broadcast.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Studio -->
+  <section class="section section--split" id="studio">
+    <div class="split__visual">
+      <div class="split__shape"></div>
+      <div class="split__caption">— N-rays studio —</div>
+    </div>
+    <div class="split__content">
+      <span class="section__num">04 / The studio</span>
+      <h2 class="section__title">One obsession: <em>the frame</em>.</h2>
+      <p>
+        N-rays is a 3D architectural visualization studio. We turn drawings, sketches
+        and ideas into photoreal renders — exteriors, interiors, products and animation —
+        for architects, interior designers, developers and product brands.
+      </p>
+      <p>
+        Every project gets the same attention to lighting, materials and composition.
+        Whether it's a single hero shot or a full marketing set, the goal is the same:
+        an image that sells the design before it's built.
+      </p>
+
+      <div class="studio__grid">
+        <div><strong>Photoreal</strong><span>Render quality</span></div>
+        <div><strong>4K–8K</strong><span>Delivery resolution</span></div>
+        <div><strong>24h</strong><span>Reply time</span></div>
+        <div><strong>∞</strong><span>Revisions until you love it</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="section section--dark">
+    <div class="section__head">
+      <span class="section__num">05 / Why N-rays</span>
+      <h2 class="section__title">Built for people who care about <em>the detail</em>.</h2>
+    </div>
+
+    <div class="why">
+      <div class="why__item">
+        <h3>Photoreal output</h3>
+        <p>Real-world lighting, material accuracy and careful post — every frame leaves the studio looking like photography, not CG.</p>
+      </div>
+      <div class="why__item">
+        <h3>Clear communication</h3>
+        <p>You'll always know where the project stands. Drafts, WIP previews and revisions — shared on time, every time.</p>
+      </div>
+      <div class="why__item">
+        <h3>Deadline first</h3>
+        <p>Tell us when you need it. We work to your launch, your client meeting, your campaign date — not ours.</p>
+      </div>
+      <div class="why__item">
+        <h3>Revisions included</h3>
+        <p>We keep going until the frame is right. No surprise invoices for round two, three or four.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section--contact" id="contact">
+    <div class="contact">
+      <div class="contact__left">
+        <span class="section__num">06 / Get in touch</span>
+        <h2 class="section__title">Have a project?<br/><em>Let's build the frame.</em></h2>
+        <p class="contact__lede">
+          Tell us a bit about the scope, the deadline and what success looks like.
+          We reply to every brief within 24 hours.
+        </p>
+
+        <div class="contact__info">
+          <div>
+            <span>WhatsApp</span>
+            <a href="https://wa.me/919033135778" target="_blank" rel="noopener">+91 90331 35778</a>
+          </div>
+          <div>
+            <span>Phone</span>
+            <a href="tel:+919033135778">+91 90331 35778</a>
+          </div>
+          <div>
+            <span>Email</span>
+            <a href="mailto:__EMAIL_HERE__">__EMAIL_HERE__</a>
+          </div>
+          <div>
+            <span>Instagram</span>
+            <a href="https://www.instagram.com/n.rays_3d/" target="_blank" rel="noopener">@n.rays_3d</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact__form" id="contactForm">
+        <label>
+          <span>Your name</span>
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          <span>Phone / WhatsApp</span>
+          <input type="tel" name="phone" />
+        </label>
+        <label>
+          <span>Project type</span>
+          <select name="type">
+            <option>Architectural exterior</option>
+            <option>Interior design render</option>
+            <option>Product / furniture viz</option>
+            <option>Animation / walkthrough</option>
+            <option>Not sure yet</option>
+          </select>
+        </label>
+        <label class="full">
+          <span>Tell us about the project</span>
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <label class="full budget">
+          <span>Budget range</span>
+          <div class="chips">
+            <input type="radio" name="budget" id="b1" /><label for="b1">&lt; ₹25k</label>
+            <input type="radio" name="budget" id="b2" /><label for="b2">₹25k–75k</label>
+            <input type="radio" name="budget" id="b3" /><label for="b3">₹75k–2L</label>
+            <input type="radio" name="budget" id="b4" /><label for="b4">₹2L+</label>
+          </div>
+        </label>
+        <button type="submit" class="btn btn--primary full">Send brief →</button>
+        <p class="form__success" id="formSuccess">Thanks — your brief is in. We'll be back within 24 hours.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <img src="assets/Logo.jpg" alt="N-rays · 3D Architectural Visualization" class="logo__img logo__img--lg" />
+        <p>3D Architectural Visualization<br/>Where your imaginations come true.</p>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <h4>Studio</h4>
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#studio">About</a>
+          <a href="#process">Process</a>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <a href="https://www.instagram.com/n.rays_3d/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://wa.me/919033135778" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="mailto:__EMAIL_HERE__">Email</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a href="tel:+919033135778">+91 90331 35778</a>
+          <a href="mailto:__EMAIL_HERE__">__EMAIL_HERE__</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 N-rays · 3D Architectural Visualization</span>
+      <span>All renders © N-rays / their respective clients</span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a href="https://wa.me/919033135778" target="_blank" rel="noopener" class="wa-fab" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M16 .4C7.4.4.4 7.4.4 16c0 2.8.7 5.5 2.1 7.9L.2 31.6l7.9-2.2c2.3 1.3 4.9 1.9 7.6 1.9h.3c8.6 0 15.6-7 15.6-15.6S24.6.4 16 .4zm0 28.5c-2.4 0-4.7-.6-6.7-1.9l-.5-.3-4.7 1.3 1.3-4.6-.3-.5C3.8 20.8 3.1 18.5 3.1 16 3.1 8.9 8.9 3.1 16 3.1S28.9 8.9 28.9 16 23.1 28.9 16 28.9zm7.1-9.7c-.4-.2-2.3-1.1-2.6-1.3-.4-.1-.6-.2-.9.2-.2.4-1 1.3-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.6-.7.2-.2.2-.4.4-.6.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.7-.9-.7h-.7c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.4 3.6 1.5 3.9c.2.2 2.7 4.2 6.6 5.9.9.4 1.6.6 2.2.8.9.3 1.8.2 2.5.2.8-.1 2.3-.9 2.6-1.9.3-.9.3-1.7.2-1.9-.1-.1-.4-.2-.8-.4z"/>
+    </svg>
+  </a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
